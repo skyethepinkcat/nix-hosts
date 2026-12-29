@@ -106,6 +106,16 @@ rec {
         "desktop"
       ];
     };
+    installer = mkHost {
+      name = "installer";
+      primaryUser = "nixos";
+      system = "x86_64-linux";
+      tags = [
+        "desktop"
+        "plasma"
+        "low power"
+      ];
+    };
     yubiwa = mkHost {
       name = "yubiwa";
       primaryUser = "ii69854";
